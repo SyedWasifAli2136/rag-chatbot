@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv
+
+# Environment — NEVER commit real API keys
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Data files — may contain sensitive company info
+data/company_info.pdf
+data/projects.xlsx
+data/processed_data.json
+
+# Temp audio files generated at runtime
+temp_input_*.mp3
+temp_output_*.mp3
+temp_chunk_*.mp3
+response.mp3
+
+# Logs
+*.log
